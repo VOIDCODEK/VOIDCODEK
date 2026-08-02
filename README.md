@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner-top.gif" width="100%" alt="banner"/>
+  <img src="./assets/banner-top.gif" width="100%" alt="banner"/>
 </p>
 
 <h1 align="center">Olá, eu sou o(a) Jhonny Felippe 👋</h1>
@@ -54,18 +54,14 @@
 ### 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VOIDCODEK&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VOIDCODEK&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VOIDCODEK&theme=github-dark-blue&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VOIDCODEK&layout=compact&theme=github_dark&hide_border=true&langs_count=8"/>
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=VOIDCODEK&theme=github-dark-blue&hide_border=true"/>
 </p>
 
 ---
 
 <p align="center">
-  <img src="./banner-bottom.gif" width="100%" alt="banner"/>
+  <img src="./assets/banner-bottom.gif" width="100%" alt="banner"/>
 </p>
 
 <p align="center">

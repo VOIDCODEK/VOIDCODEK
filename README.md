@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner-top.gif" width="100%" alt="banner"/>
+</p>
+
 <h1 align="center">Olá, eu sou o(a) Jhonny Felippe 👋</h1>
 
 <p align="center">
@@ -59,6 +63,10 @@
 </p>
 
 ---
+
+<p align="center">
+  <img src="./banner-bottom.gif" width="100%" alt="banner"/>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=VOIDCODEK&color=2ea043&style=flat-square&label=Visualizações"/>

@@ -2,7 +2,7 @@
   <img src="./assets/banner-top.gif" width="100%" alt="banner"/>
 </p>
 
-<h1 align="center">Olá, eu sou o(a) Jhonny Felippe 👋</h1>
+<h1 align="center">Olá, eu sou o Jhonny Felippe 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=500&lines=JavaScript+%7C+TypeScript+%7C+Node.js;Construindo+uma+base+de+dados+de+seguran%C3%A7a;Aprendendo+Java+e+COBOL" alt="Typing SVG" />

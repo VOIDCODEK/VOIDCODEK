@@ -11,14 +11,14 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jhonnyfelippe/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:contato.jhonnyneves@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://instagram.com/VOIDCODEK"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="[https://www.instagram.com/jhonny.devv]"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
 
 ---
 
 ### 🧑‍💻 Sobre mim
 
-- 🔭 Trabalhando atualmente em: um projeto pessoal solo — uma **base de dados de segurança para um app**
+- 🔭 Trabalhando atualmente em: um projeto pessoal solo — uma **Transcrição e edição automatica de videos e audios**
 - 🌱 Estudando: `Java` e dando uma olhada em `COBOL`
 - 💻 Já manjo de: `JavaScript`, `TypeScript` e `SQL`
 - 💬 Pergunte-me sobre: `JavaScript, TypeScript, SQL, Java`
